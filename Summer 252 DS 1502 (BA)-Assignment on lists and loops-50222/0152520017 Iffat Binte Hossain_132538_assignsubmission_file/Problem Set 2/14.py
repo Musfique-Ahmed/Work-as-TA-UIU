@@ -1,0 +1,1 @@
+print("Korte pari nai")

@@ -1,0 +1,13 @@
+finish_times = list(map(float, input().split()))
+
+sorted_times = sorted(finish_times)
+
+first_time = sorted_times[0]
+second_time = sorted_times[1]
+third_time = sorted_times[2]
+
+first_pos = finish_times.index(first_time) + 1
+second_pos = finish_times.index(second_time) + 1
+print("1st position: Participant", first_pos)
+print("2nd position: Participant", second_pos)
+print("3rd position: Participant", third_pos)

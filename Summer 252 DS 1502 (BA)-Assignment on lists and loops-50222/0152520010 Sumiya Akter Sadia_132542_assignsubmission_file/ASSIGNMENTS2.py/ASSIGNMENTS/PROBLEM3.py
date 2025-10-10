@@ -1,0 +1,6 @@
+N=int(input("Enter a number: "))
+for i in range(1,N+1):
+    if i%2==0:
+        print("0", end="")
+    else:
+        print("1", end="")    

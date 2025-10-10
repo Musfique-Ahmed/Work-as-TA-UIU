@@ -1,0 +1,8 @@
+number=int(input())
+for i in range(number):
+    for k in range(number):
+            if i==k:
+                  print("1",end="")
+            else:
+                  print("0",end="")
+    print()

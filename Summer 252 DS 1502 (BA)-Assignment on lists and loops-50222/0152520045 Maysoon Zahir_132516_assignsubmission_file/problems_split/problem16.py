@@ -1,0 +1,5 @@
+arr = list(map(int, input("Enter finish times: ").split()))
+sorted_times = sorted((val, idx) for idx, val in enumerate(arr))
+print("First Place:", sorted_times[0][1])
+print("Second Place:", sorted_times[1][1])
+print("Third Place:", sorted_times[2][1])
